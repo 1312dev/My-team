@@ -9,7 +9,7 @@ Free · macOS & Windows · English / Українська / Русский
 [![Latest release](https://img.shields.io/github/v/release/1312dev/my-team?label=release&color=0A84FF)](https://github.com/1312dev/my-team/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/1312dev/my-team/total?color=A04ED0)](https://github.com/1312dev/my-team/releases)
 
-[**⬇ Download**](https://github.com/1312dev/my-team/releases/latest) · [What's inside](#whats-inside) · [Install](#install) · [Website](https://1312wrap.dev/my-team.html) · [Українською](#українською)
+[**⬇ Download**](https://github.com/1312dev/my-team/releases/latest) · [What's inside](#whats-inside) · [Install](#install) · [Website](https://1312wrap.dev/my-team) · [Українською](#українською)
 
 <br>
 
@@ -49,7 +49,7 @@ is one click away. Your data stays on your computer. No sign-up, no ads, no fees
   currency exchange, payroll and a budget plan. Rates come from the ECB and the National Bank of Ukraine.
 - **Sponsors** — contracts and obligations (posts, stories, logos on the car, events) with proof for each one.
 - **Sponsor reports** with infographics and **acts** in PDF or DOCX.
-- **Social media (beta)** — Instagram, YouTube and TikTok stats of the team and the drivers in one place.
+- **Social media (beta)** — YouTube stats of the team and the drivers in one place. Instagram is in development.
 
 **Overview**
 - **Home** — team balance, tasks, the next event with the weather, a budget chart and notifications.
@@ -89,7 +89,7 @@ My Team has no accounts and no analytics. It goes online only to fetch exchange 
 check GitHub for updates, send to Telegram (if you turn it on), load social media stats (if you connect an account)
 and talk to your own server (if you set one up).
 
-[Privacy policy](https://1312wrap.dev/my-team-privacy.html) · [Delete your data](https://1312wrap.dev/my-team-data-deletion.html) · [Terms of use](https://1312wrap.dev/terms.html)
+[Privacy policy](https://1312wrap.dev/my-team-privacy) · [Delete your data](https://1312wrap.dev/my-team-data-deletion) · [Terms of use](https://1312wrap.dev/terms)
 
 ## Developer
 
@@ -142,7 +142,7 @@ Designed and developed by **1312 Wrap Design** — questions, ideas and bug repo
   зарплати й план бюджету. Курси ЄЦБ і Національного банку України.
 - **Спонсори** — договори й зобовʼязання (пости, сторіс, логотипи на авто, заходи) з підтвердженням кожного.
 - **Звіти спонсорам** з інфографікою та **акти** в PDF або DOCX.
-- **Соцмережі (бета)** — статистика Instagram, YouTube і TikTok команди та пілотів в одному місці.
+- **Соцмережі (бета)** — статистика YouTube команди та пілотів в одному місці. Instagram у розробці.
 
 **Огляд**
 - **Головна** — баланс команди, завдання, найближчий захід із погодою, графік бюджету й сповіщення.
@@ -181,7 +181,7 @@ My Team сам пропонує нові версії.
 перевірку оновлень на GitHub, надсилання в Telegram (якщо ввімкнено), статистику соцмереж (якщо підключено акаунт)
 та обмін із вашим сервером (якщо налаштовано).
 
-[Політика конфіденційності](https://1312wrap.dev/my-team-privacy.html) · [Видалення даних](https://1312wrap.dev/my-team-data-deletion.html) · [Умови використання](https://1312wrap.dev/terms.html)
+[Політика конфіденційності](https://1312wrap.dev/my-team-privacy) · [Видалення даних](https://1312wrap.dev/my-team-data-deletion) · [Умови використання](https://1312wrap.dev/terms)
 
 ### Розробник
 
