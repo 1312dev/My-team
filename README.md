@@ -9,7 +9,7 @@ Free · macOS & Windows · English / Українська / Русский
 [![Latest release](https://img.shields.io/github/v/release/1312dev/my-team?label=release&color=0A84FF)](https://github.com/1312dev/my-team/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/1312dev/my-team/total?color=A04ED0)](https://github.com/1312dev/my-team/releases)
 
-[**⬇ Download**](https://github.com/1312dev/my-team/releases/latest) · [What's inside](#whats-inside) · [Install](#install) · [Website](https://1312wrap.dev/my-team) · [Українською](#українською)
+[**⬇ Download**](https://github.com/1312dev/my-team/releases/latest) · [What's new](#whats-new-in-110) · [What's inside](#whats-inside) · [Install](#install) · [Website](https://1312wrap.dev/my-team) · [Українською](#українською)
 
 <br>
 
@@ -18,6 +18,15 @@ Free · macOS & Windows · English / Українська / Русский
 </div>
 
 <br>
+
+## What's new in 1.1.0
+
+> **YouTube works for everyone.** Google has reviewed and approved My Team, so *Log in with Google* now works
+> with any Google account that has a YouTube channel — no testers list, no "app isn't verified" warning
+> and no signing in again every week. Connect the team and driver channels in *Social media* and see views,
+> watch time, audience and every video in one place and in sponsor reports.
+
+Full list of changes — in [Releases](https://github.com/1312dev/my-team/releases/latest).
 
 ## Why My Team
 
@@ -49,7 +58,8 @@ is one click away. Your data stays on your computer. No sign-up, no ads, no fees
   currency exchange, payroll and a budget plan. Rates come from the ECB and the National Bank of Ukraine.
 - **Sponsors** — contracts and obligations (posts, stories, logos on the car, events) with proof for each one.
 - **Sponsor reports** with infographics and **acts** in PDF or DOCX.
-- **Social media (beta)** — YouTube stats of the team and the drivers in one place. Instagram is in development.
+- **Social media** — connect the YouTube channels of the team and the drivers with one button: views, watch time,
+  audience, traffic sources and stats for every video. Instagram is in development.
 
 **Overview**
 - **Home** — team balance, tasks, the next event with the weather, a budget chart and notifications.
@@ -112,6 +122,13 @@ Designed and developed by **1312 Wrap Design** — questions, ideas and bug repo
 
 [**⬇ Завантажити**](https://github.com/1312dev/my-team/releases/latest)
 
+### Що нового в 1.1.0
+
+> **YouTube працює для всіх.** Google перевірив і схвалив My Team, тож «Увійти через Google» тепер працює
+> з будь-яким акаунтом Google, у якого є канал YouTube — без списку тестувальників, без попередження
+> «застосунок не перевірено» й без повторного входу щотижня. Підключіть канали команди й пілотів у «Соцмережах»
+> і бачте перегляди, час перегляду, аудиторію та кожне відео в одному місці й у звітах спонсорам.
+
 ### Навіщо My Team
 
 Зроблено людьми з автоспорту. Команда зазвичай живе в таблицях, чатах і чиїйсь памʼяті — який сетап на якому авто,
@@ -142,7 +159,8 @@ Designed and developed by **1312 Wrap Design** — questions, ideas and bug repo
   зарплати й план бюджету. Курси ЄЦБ і Національного банку України.
 - **Спонсори** — договори й зобовʼязання (пости, сторіс, логотипи на авто, заходи) з підтвердженням кожного.
 - **Звіти спонсорам** з інфографікою та **акти** в PDF або DOCX.
-- **Соцмережі (бета)** — статистика YouTube команди та пілотів в одному місці. Instagram у розробці.
+- **Соцмережі** — канали YouTube команди й пілотів підключаються однією кнопкою: перегляди, час перегляду,
+  аудиторія, джерела трафіку й статистика кожного відео. Instagram у розробці.
 
 **Огляд**
 - **Головна** — баланс команди, завдання, найближчий захід із погодою, графік бюджету й сповіщення.
