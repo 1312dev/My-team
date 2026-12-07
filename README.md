@@ -9,7 +9,7 @@ Free · macOS & Windows · English / Українська / Русский
 [![Latest release](https://img.shields.io/github/v/release/1312dev/my-team?label=release&color=0A84FF)](https://github.com/1312dev/my-team/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/1312dev/my-team/total?color=A04ED0)](https://github.com/1312dev/my-team/releases)
 
-[**⬇ Download**](https://github.com/1312dev/my-team/releases/latest) · [What's new](#whats-new-in-110) · [What's inside](#whats-inside) · [Install](#install) · [Website](https://1312wrap.dev/my-team) · [Українською](#українською)
+[**⬇ Download**](https://github.com/1312dev/my-team/releases/latest) · [What's new](#whats-new-in-120) · [Screenshots](#screenshots) · [What's inside](#whats-inside) · [Install](#install) · [Website](https://1312wrap.dev/my-team) · [Українською](#українською)
 
 <br>
 
@@ -19,14 +19,48 @@ Free · macOS & Windows · English / Українська / Русский
 
 <br>
 
-## What's new in 1.1.0
+## What's new in 1.2.0
 
-> **YouTube works for everyone.** Google has reviewed and approved My Team, so *Log in with Google* now works
-> with any Google account that has a YouTube channel — no testers list, no "app isn't verified" warning
-> and no signing in again every week. Connect the team and driver channels in *Social media* and see views,
-> watch time, audience and every video in one place and in sponsor reports.
+> **The last free version, and the most complete one.** My Team 1.2.0 stays free and keeps working.
+> The next big step, **My Team 2.0**, adds a web version, a phone app and shared data for the whole team.
+> It will be a subscription, and you will be able to move your data from 1.2.0. [Be the first to know →](https://1312wrap.dev/my-team)
+
+- **Social media analytics in reports.** Follower growth, reach, engagement, content formats, audience, geography, traffic sources and top posts with pictures.
+  Or a report for a single video, Reels or story.
+- **Sponsor reports in Reports.** The same document as Sponsors → Reporting, with its own social media period, chosen accounts and full or brief analytics.
+- **Every report goes deeper.** The general report covers money, events, tasks, stock, cars, people, sponsors and social media.
+  New sections and filters for tasks, cars, people, sponsor negotiations, sent presentations and content posted during events.
+- **Report filters and templates.** Save the type, period and filters as a template and build the report in one click.
+- **Income and expenses on every contact,** plus a ranking of contacts by total turnover.
+- **Compact video and post statistics** for YouTube and Instagram, with a layout you can customise.
+- **Paid tasks in one line.** The quick task line has a payment button: mark a task as unpaid or paid, and a paid one goes straight to Finance.
+- **Page layouts.** Choose which widgets each page shows, in what order and how wide: Home, races, finance, sponsors and every social media page.
+- **Notifications in one row** on Home, with arrows when there are more.
+- **Import from Excel and CSV** into stock, tasks, staff, companies and clients, with a template in your language and a preview before anything is saved. Existing records are never deleted.
+- **Instagram statistics are in development.** Only accounts we have given access can connect for now.
+  To get access, message us on [Telegram](https://t.me/wrap1312design) or at [hello@1312wrap.dev](mailto:hello@1312wrap.dev) with your account handle.
+  YouTube works for everyone.
 
 Full list of changes — in [Releases](https://github.com/1312dev/my-team/releases/latest).
+
+## Screenshots
+
+<table>
+<tr><td><img src="media/screenshots/01-home.jpg" alt="Home: team balance, tasks, next trip and upcoming events"></td><td><img src="media/screenshots/02-garage.jpg" alt="Garage: driver cars with spec and setups"></td></tr>
+<tr><td align="center"><sub>Home</sub></td><td align="center"><sub>Garage</sub></td></tr>
+<tr><td><img src="media/screenshots/03-stock.jpg" alt="Stock: parts, tyres and tools with places and low stock"></td><td><img src="media/screenshots/05-trip-planning.jpg" alt="Trip planning: who goes, cars, staff and timing"></td></tr>
+<tr><td align="center"><sub>Stock</sub></td><td align="center"><sub>Trip planning</sub></td></tr>
+<tr><td><img src="media/screenshots/06-tasks.jpg" alt="Tasks with payments, checklists and deadlines"></td><td><img src="media/screenshots/07-finance.jpg" alt="Finance: balance, cash flow and budget"></td></tr>
+<tr><td align="center"><sub>Tasks</sub></td><td align="center"><sub>Finance</sub></td></tr>
+<tr><td><img src="media/screenshots/08-sponsors.jpg" alt="Sponsors: contracts, payments and obligations"></td><td><img src="media/screenshots/09-social-media.jpg" alt="Social media: followers, views and reach across accounts"></td></tr>
+<tr><td align="center"><sub>Sponsors</sub></td><td align="center"><sub>Social media</sub></td></tr>
+<tr><td><img src="media/screenshots/11-reports.jpg" alt="Social media report with full analytics, templates and filters"></td><td><img src="media/screenshots/12-contacts.jpg" alt="Contacts with income and expenses on each card and a turnover ranking"></td></tr>
+<tr><td align="center"><sub>Reports</sub></td><td align="center"><sub>Contacts</sub></td></tr>
+<tr><td><img src="media/screenshots/13-page-layout.jpg" alt="Page layout: widgets, order and width"></td><td><img src="media/screenshots/14-telegram.jpg" alt="Telegram bot, chats and personal notifications"></td></tr>
+<tr><td align="center"><sub>Page layout</sub></td><td align="center"><sub>Telegram</sub></td></tr>
+</table>
+
+<sub>Screenshots use demo data.</sub>
 
 ## Why My Team
 
@@ -57,18 +91,19 @@ is one click away. Your data stays on your computer. No sign-up, no ads, no fees
 - **Finance in several currencies** — rates are fixed on the day of each entry, a balance per currency,
   currency exchange, payroll and a budget plan. Rates come from the ECB and the National Bank of Ukraine.
 - **Sponsors** — contracts and obligations (posts, stories, logos on the car, events) with proof for each one.
-- **Sponsor reports** with infographics and **acts** in PDF or DOCX.
+- **Sponsor reports** with infographics, post pictures and **acts** in PDF or DOCX.
 - **Social media** — connect the YouTube channels of the team and the drivers with one button: views, watch time,
-  audience, traffic sources and stats for every video. Instagram is in development.
+  audience, traffic sources and stats for every video. Instagram is in development, access on request.
 
 **Overview**
 - **Home** — team balance, tasks, the next event with the weather, a budget chart and notifications.
-- **Reports and documents** — race and team reports, a documents folder with a built-in viewer and spreadsheet editor.
+- **Reports and documents** — race and team reports with filters and templates, a documents folder with a built-in viewer and spreadsheet editor.
 - **Telegram bot** — tasks, upcoming events and reports to the team chats and to each person,
   sent from your computer or from your own server.
 
 **Yours**
 - **Data on your computer** — automatic backups, export and import in one file.
+- **Your own page layouts** — which widgets each page shows, in what order and how wide.
 - **Dark and light themes**, nine accent colours, three languages.
 - **Updates from GitHub** — a new release shows up right on the Home screen with an *Update* button.
 
@@ -105,7 +140,7 @@ and talk to your own server (if you set one up).
 
 Designed and developed by **1312 Wrap Design** — questions, ideas and bug reports are welcome.
 
-[Telegram](https://t.me/wrap1312design) · [Instagram](https://www.instagram.com/1312.wrap.design/) ·
+[Telegram](https://t.me/wrap1312design) · [hello@1312wrap.dev](mailto:hello@1312wrap.dev) · [Instagram](https://www.instagram.com/1312.wrap.design/) ·
 [Behance](https://www.behance.net/wrapdesign1) · [YouTube](https://www.youtube.com/@1312wrapdesign) ·
 [GitHub](https://github.com/1312dev) · [Website](https://1312wrap.dev/)
 
@@ -122,12 +157,27 @@ Designed and developed by **1312 Wrap Design** — questions, ideas and bug repo
 
 [**⬇ Завантажити**](https://github.com/1312dev/my-team/releases/latest)
 
-### Що нового в 1.1.0
+### Що нового в 1.2.0
 
-> **YouTube працює для всіх.** Google перевірив і схвалив My Team, тож «Увійти через Google» тепер працює
-> з будь-яким акаунтом Google, у якого є канал YouTube — без списку тестувальників, без попередження
-> «застосунок не перевірено» й без повторного входу щотижня. Підключіть канали команди й пілотів у «Соцмережах»
-> і бачте перегляди, час перегляду, аудиторію та кожне відео в одному місці й у звітах спонсорам.
+> **Остання безкоштовна версія, і найповніша.** My Team 1.2.0 залишається безкоштовною й далі працюватиме.
+> Наступний великий крок, **My Team 2.0**, додасть веб-версію, застосунок на телефон і спільні дані для всієї команди.
+> Вона вийде за підпискою, а дані з 1.2.0 можна буде перенести. [Дізнатися першим →](https://1312wrap.dev/my-team)
+
+- **Аналітика соцмереж у звітах.** Динаміка підписників, охоплення, залученість, формати контенту, аудиторія, географія, джерела трафіку й найкращі публікації з картинками.
+  Або звіт по одному відео, Reels чи сторіс.
+- **Звіт спонсору у «Звітах».** Той самий документ, що у «Спонсори → Звітність», зі своїм періодом соцмереж, вибором акаунтів і повною чи короткою аналітикою.
+- **Кожен звіт глибший.** Загальний звіт охоплює гроші, заходи, задачі, склад, авто, людей, спонсорів і соцмережі.
+  Нові розділи й фільтри для задач, авто, людей, переговорів зі спонсорами, надісланих презентацій і контенту під час заходів.
+- **Фільтри й шаблони звітів.** Збережіть тип, період і фільтри як шаблон і збирайте звіт в одне натискання.
+- **Доходи й витрати на кожному контакті** і рейтинг контактів за оборотом.
+- **Компактна статистика відео й публікацій** YouTube та Instagram із налаштуванням вигляду.
+- **Оплачені задачі в один рядок.** У рядку швидкого створення задачі є кнопка оплати, оплачена задача одразу потрапляє у «Фінанси».
+- **Розкладка сторінок.** Оберіть, які віджети показує кожна сторінка, у якому порядку й якої ширини.
+- **Сповіщення на головній одним рядком** зі стрілками, коли їх більше.
+- **Імпорт з Excel і CSV** у склад, задачі, персонал, компанії й клієнтів, із шаблоном вашою мовою й переглядом перед збереженням. Наявні записи не видаляються.
+- **Статистика Instagram у розробці.** Поки підключитися можуть лише акаунти, яким ми відкрили доступ.
+  Щоб отримати доступ, напишіть у [Telegram](https://t.me/wrap1312design) або на [hello@1312wrap.dev](mailto:hello@1312wrap.dev) і вкажіть нік акаунта.
+  YouTube працює для всіх.
 
 ### Навіщо My Team
 
@@ -160,7 +210,7 @@ Designed and developed by **1312 Wrap Design** — questions, ideas and bug repo
 - **Спонсори** — договори й зобовʼязання (пости, сторіс, логотипи на авто, заходи) з підтвердженням кожного.
 - **Звіти спонсорам** з інфографікою та **акти** в PDF або DOCX.
 - **Соцмережі** — канали YouTube команди й пілотів підключаються однією кнопкою: перегляди, час перегляду,
-  аудиторія, джерела трафіку й статистика кожного відео. Instagram у розробці.
+  аудиторія, джерела трафіку й статистика кожного відео. Instagram у розробці, доступ за запитом.
 
 **Огляд**
 - **Головна** — баланс команди, завдання, найближчий захід із погодою, графік бюджету й сповіщення.
@@ -205,10 +255,10 @@ My Team сам пропонує нові версії.
 
 Дизайн і розробка — **1312 Wrap Design**. Пишіть з питаннями, ідеями й знайденими помилками.
 
-[Telegram](https://t.me/wrap1312design) · [Instagram](https://www.instagram.com/1312.wrap.design/) ·
+[Telegram](https://t.me/wrap1312design) · [hello@1312wrap.dev](mailto:hello@1312wrap.dev) · [Instagram](https://www.instagram.com/1312.wrap.design/) ·
 [Behance](https://www.behance.net/wrapdesign1) · [YouTube](https://www.youtube.com/@1312wrapdesign) ·
 [GitHub](https://github.com/1312dev) · [Website](https://1312wrap.dev/)
 
 <br>
 
-<div align="center"><sub>© 2026 1312 Wrap Design · My Team is free to use</sub></div>
+<div align="center"><sub>© 2026 1312 Wrap Design · My Team 1.2.0 is free to use</sub></div>
